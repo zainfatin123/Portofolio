@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Autour+One&family=Cal+Sans&family=DotGothic16&family=Emilys+Candy&family=Fredoka:wght@300..700&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Gabarito:wght@400..900&family=Kalam:wght@300;400;700&family=Kiwi+Maru&family=Kosugi&family=Kosugi+Maru&family=Kumar+One&family=M+PLUS+1:wght@100..900&family=M+PLUS+Rounded+1c&family=Mochiy+Pop+One&family=Mochiy+Pop+P+One&family=Monomakh&family=Noto+Sans+JP:wght@100..900&family=Playpen+Sans+Deva:wght@100..800&family=RocknRoll+One&family=Rowdies:wght@300;400;700&family=Sniglet:wght@400;800&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Sriracha&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&family=Yusei+Magic&family=Zen+Maru+Gothic&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4e4d4;
+    background-image: url(img/perahu.png);
+    background-repeat: no-repeat;
+    background-position: bottom left;
+    width: 553px;
+    height: 790px;
+  
+}
+
+#navigasi {
+    background-color: #c5575f;
+    background-position: top;
+    width: 800px;
+    height: 130px;
+    border-radius: 35px;
+    margin-top: 35px;
+    margin-left: 80px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 150px;
+    position: fixed;
+    z-index: 99;
+    width: 50%;
+    top: 0;
+}
+
+#awan {
+    margin-left: -50px;
+    width: 234px;
+    height: 167px;
+    margin-right: 40px;
+    animation: goyang 2s infinite alternate;
+}
+
+@keyframes goyang {
+  0%   { transform: rotate(-5deg); }
+  50%  { transform: rotate(5deg); }
+  100% { transform: rotate(-5deg); }
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    font-size: 30px;
+    gap: 90px;
+}
+
+a {
+    color: #ecfae5;
+    text-decoration: none;
+    font-family: "Andika", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #000;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  transform: translateY(-3px);
+}
+
+.text {
+    padding-top: 200px;
+    color: #d05a79;
+    font-size: 36px;
+    margin-left: 910px;
+    font-family: "RocknRoll One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#kontak {
+    margin-left: 600px;
+    padding-top: 100px;
+    background-image: url(img/border4.png);
+    background-repeat: no-repeat;
+    width: 791px;
+    height: 485px;
+}
+
+.border {
+    width: 791px;
+    height: 485px;
+    margin-top: 50px;
+}
+
+.foto {
+    margin-left: 150px;
+    margin-top: 90px;
+    width: 75px;
+    height: 57px;
+
+}
+
+.email {
+    color: #8b5a2b;
+    font-size: 36px;
+    margin-left: 260px;
+    margin-top: -65px;
+    font-family: "Yusei Magic", sans-serif;
+    font-weight: 400;
+    font-style: normal
+}

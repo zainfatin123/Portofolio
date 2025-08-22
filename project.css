@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Autour+One&family=Cal+Sans&family=DotGothic16&family=Emilys+Candy&family=Fredoka:wght@300..700&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Gabarito:wght@400..900&family=Kalam:wght@300;400;700&family=Kiwi+Maru&family=Kosugi&family=Kosugi+Maru&family=Kumar+One&family=M+PLUS+1:wght@100..900&family=M+PLUS+Rounded+1c&family=Mochiy+Pop+One&family=Mochiy+Pop+P+One&family=Monomakh&family=Noto+Sans+JP:wght@100..900&family=Playpen+Sans+Deva:wght@100..800&family=RocknRoll+One&family=Rowdies:wght@300;400;700&family=Sniglet:wght@400;800&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Sriracha&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&family=Yusei+Magic&family=Zen+Maru+Gothic&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4e4d4;
+    background-image: url(img/bunga.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+  
+}
+
+#navigasi {
+    background-color: #c5575f;
+    background-position: top;
+    width: 800px;
+    height: 130px;
+    border-radius: 35px;
+    margin-top: 35px;
+    margin-left: 80px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 150px;
+    position: fixed;
+    z-index: 99;
+    width: 50%;
+    top: 0;
+}
+
+#awan {
+    margin-left: -50px;
+    width: 234px;
+    height: 167px;
+    margin-right: 40px;
+    animation: goyang 2s infinite alternate;
+}
+
+@keyframes goyang {
+  0%   { transform: rotate(-5deg); }
+  50%  { transform: rotate(5deg); }
+  100% { transform: rotate(-5deg); }
+}
+
+ul {
+    list-style: none;
+    display: flex;    
+    font-size: 30px;
+    gap: 90px;
+}
+
+a {
+    color: #ecfae5;
+    text-decoration: none;
+    font-family: "Andika", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #000;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  transform: translateY(-3px);
+}
+
+#judul {
+    margin-top: 250px;
+    font-size: 36px;
+    color: #ca4d68;
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: "RocknRoll One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Text {
+    color: #8b5a2b;
+    font-size: 30px;
+    margin-left: 200px;
+    font-family: "Yusei Magic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    display: inline;
+    background: linear-gradient(transparent 50%, #eaacaf 80%);
+}
+
+.Banner {
+    color: #8b5a2b;
+    font-size: 30px;
+    margin-left: 200px;
+    font-family: "Yusei Magic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    display: inline;
+    background: linear-gradient(transparent 50%, #eaacaf 80%);
+}
+
+.slideshow-container1 {
+      max-width: 972px;
+      position: relative;
+      margin: 20px auto;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .slideshow-container2 {
+      max-width: 1078px;
+      position: relative;
+      margin: 20px auto;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .mySlides1, .mySlides2 {
+      display: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    /* Tombol next & prev */
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 16px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      border-radius: 0 3px 3px 0;
+      user-select: none;
+      background: rgba(0,0,0,0.5);
+    }
+    .next {
+      right: 0;
+      border-radius: 3px 0 0 3px;
+    }
+
+    /* Dots */
+    .dots {
+      text-align: center;
+      margin: 10px 0;
+      margin-bottom: 80px;
+    }
+    .dot1, .dot2 {
+      cursor: pointer;
+      height: 12px;
+      width: 12px;
+      margin: 0 4px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .active {
+      background-color: #717171;
+    }
+
+    #hotel {
+        background-image: url(img/border2.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 1186px;
+        height: 999px;
+        margin: 0 auto;
+        margin-bottom: 130px;
+    }
+
+    .text-hotel {
+        color: #8b5a2b;
+        font-size: 34px;
+        margin-left: 500px;
+        font-family: "Yusei Magic", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        display: inline;
+        background: linear-gradient(transparent 50%, #eaacaf 80%);
+    }
+
+    .foto-hotel {
+        width: 1034px;
+        height: 846px;
+        margin-left: 80px;
+        margin-top: 30px;
+    }
+
+    #restoran {
+        background-image: url(img/border3.png);
+        background-repeat: no-repeat;
+        width: 1186px;
+        height: 1712px;
+        margin: 0 auto;
+    }
+
+    .text-resto {
+        color: #8b5a2b;
+        font-size: 34px;
+        margin-left: 465px;
+        font-family: "Yusei Magic", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        display: inline;
+        background: linear-gradient(transparent 50%, #eaacaf 80%);
+    }
+
+    .foto-resto {
+        width: 1021px;
+        height: 1549px;
+        margin-left: 80px;
+        margin-top: 40px;
+    }
+
+#bg {
+  background-image: url("img/puncak.png");
+  
+  width: 1440px;
+  height: 375px;
+}

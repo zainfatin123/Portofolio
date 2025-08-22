@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div id="navigasi">
+       <img id="awan" src="img/cloud.png" alt="">
+        <ul id="menu">
+            <li>
+                <a href="index.html">Profile</a>
+            </li>
+            <li>
+                <a href="project.html">Project</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul> 
+    </div>
+    <div id="judul">
+        <p>MY PROJECT</p>
+    </div>
+    <div>
+        <p class="Text">Text and Styling</p>
+    </div>
+  <!-- SLIDESHOW 1 -->
+<div class="slideshow-container1">
+  <div class="mySlides1"><img src="img/24-2-25/01---Copy.jpg"></div>
+  <div class="mySlides1"><img src="img/24-2-25/02.jpg"></div>
+  <div class="mySlides1"><img src="img/24-2-25/03---Copy.jpg"></div>
+  <div class="mySlides1"><img src="img/24-2-25/04---Copy.jpg"></div>
+
+  <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+</div>
+<div class="dots">
+  <span class="dot1" onclick="currentSlide1(1)"></span>
+  <span class="dot1" onclick="currentSlide1(2)"></span>
+  <span class="dot1" onclick="currentSlide1(3)"></span>
+  <span class="dot1" onclick="currentSlide1(4)"></span>
+</div>
+<div>
+    <p class="Banner">Banner Ozora</p>
+</div>
+<!-- SLIDESHOW 2 -->
+<div class="slideshow-container2">
+  <div class="mySlides2"><img src="img/REVISI/design-1.jpg"></div>
+  <div class="mySlides2"><img src="img/REVISI/design 2- 1.png"></div>
+  <div class="mySlides2"><img src="img/REVISI/design-3.jpg"></div>
+  <div class="mySlides2"><img src="img/REVISI/design-4.jpg"></div>
+
+  <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+</div>
+<div class="dots">
+  <span class="dot2" onclick="currentSlide2(1)"></span>
+  <span class="dot2" onclick="currentSlide2(2)"></span>
+  <span class="dot2" onclick="currentSlide2(3)"></span>
+  <span class="dot2" onclick="currentSlide2(4)"></span>
+</div>
+<script>
+/* Slideshow 1 */
+let slideIndex1 = 1;
+showSlides1(slideIndex1);
+
+function plusSlides1(n) { showSlides1(slideIndex1 += n); }
+function currentSlide1(n) { showSlides1(slideIndex1 = n); }
+
+function showSlides1(n) {
+  let slides = document.getElementsByClassName("mySlides1");
+  let dots = document.getElementsByClassName("dot1");
+  if (n > slides.length) {slideIndex1 = 1}
+  if (n < 1) {slideIndex1 = slides.length}
+  for (let i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+  for (let i = 0; i < dots.length; i++) { dots[i].className = dots[i].className.replace(" active", ""); }
+  slides[slideIndex1-1].style.display = "block";
+  dots[slideIndex1-1].className += " active";
+}
+
+/* Slideshow 2 */
+let slideIndex2 = 1;
+showSlides2(slideIndex2);
+
+function plusSlides2(n) { showSlides2(slideIndex2 += n); }
+function currentSlide2(n) { showSlides2(slideIndex2 = n); }
+
+function showSlides2(n) {
+  let slides = document.getElementsByClassName("mySlides2");
+  let dots = document.getElementsByClassName("dot2");
+  if (n > slides.length) {slideIndex2 = 1}
+  if (n < 1) {slideIndex2 = slides.length}
+  for (let i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+  for (let i = 0; i < dots.length; i++) { dots[i].className = dots[i].className.replace(" active", ""); }
+  slides[slideIndex2-1].style.display = "block";
+  dots[slideIndex2-1].className += " active";
+}
+</script>
+
+<div id="hotel">
+    <p class="text-hotel">Ozora Hotel</p>
+    <img class="foto-hotel" src="img/hotel.png" alt="">
+</div>
+<div id="restoran">
+    <p class="text-resto">Ozora Restaurant</p>
+    <img class="foto-resto" src="img/restoran.png" alt="">
+</div>
+<div id="bg"></div>
+</body>
+</html>
